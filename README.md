@@ -40,4 +40,4 @@ A collection of my certificates, internships, and activities in data science, ma
 
 ---
 
-**Deena Jose** | [GitHub](https://github.com/deenajose) | [LinkedIn](https://www.linkedin.com/in/<your-profile>)
+**Deena Jose** | [GitHub](https://github.com/deenajose) | [LinkedIn](https://www.linkedin.com/in/deenajose)
