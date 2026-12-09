@@ -38,8 +38,6 @@ A collection of my certificates, internships, and activities in data science, ma
 | Sub Coordinator                      | Tantra'24 National Level Techfest, VJEC | Nov 8, 2024 | [JPG](1796837765225_Deena_Jose_tantra_subcordinator.jpg) |
 | Event Participant (Prison Break 2.0) | Tantra'24, VJEC                         | Nov 8, 2024 | [PDF](DEENA_JOSE_TANTRA_PRISON_BREAK.pdf)                |
 
-[View all certificates →](https://github.com/deenajose/certifications)
-
 ---
 
 **Deena Jose** | [GitHub](https://github.com/deenajose) | [LinkedIn](https://www.linkedin.com/in/<your-profile>)
